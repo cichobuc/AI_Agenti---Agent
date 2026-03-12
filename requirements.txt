@@ -1,0 +1,8 @@
+langchain==0.3.25
+langchain-community==0.3.23
+langchain-anthropic==0.3.22
+anthropic==0.84.0
+duckduckgo-search==6.3.7
+wikipedia==1.4.0
+pandas==2.2.3
+python-dotenv==1.0.1

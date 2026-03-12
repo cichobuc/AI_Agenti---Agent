@@ -1,0 +1,7 @@
+ticker,name,shares,buy_price,current_price,sector
+AAPL,Apple Inc,10,150.00,189.50,Technology
+MSFT,Microsoft Corp,5,280.00,415.00,Technology
+VOO,Vanguard S&P 500 ETF,20,380.00,495.00,ETF
+BTC,Bitcoin,0.5,35000.00,67000.00,Crypto
+NVDA,NVIDIA Corp,8,450.00,875.00,Technology
+JNJ,Johnson & Johnson,15,165.00,152.00,Healthcare
